@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "158251947519",
+    "project_id": "onepiece-b40b5",
+    "storage_bucket": "onepiece-b40b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:158251947519:android:3418c7803002ffb10203ca",
+        "android_client_info": {
+          "package_name": "com.op.messenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHvLlTsxp6iWMC2dvY4RdUDW4CtoI9yyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
